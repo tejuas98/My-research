@@ -1,0 +1,77 @@
+/* Shared CSS for My Research website */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=Space+Mono&display=swap');
+
+:root {
+  --bg-primary: #FAF9F6; /* Alabaster off-white */
+  --text-primary: #111111; /* Off-black */
+  --text-secondary: #555555;
+  --border-color: #E0DFD5; /* Subtle warm divider */
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-mono {
+  font-family: 'Space Mono', monospace;
+}
+
+/* Beautiful styling for ASCII diagrams inside pre tags */
+pre {
+  font-family: 'Space Mono', monospace;
+  background-color: #F3F2EA; /* Warm code container */
+  border: 1px solid var(--border-color);
+  padding: 1.25rem;
+  overflow-x: auto;
+  font-size: 0.825rem;
+  line-height: 1.4;
+  color: #222222;
+  border-radius: 4px;
+}
+
+code {
+  font-family: 'Space Mono', monospace;
+  background-color: #F3F2EA;
+  padding: 0.125rem 0.25rem;
+  font-size: 0.85rem;
+  border-radius: 3px;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+
+/* Micro-animations */
+a, button, input {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4C3B5;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #949385;
+}
